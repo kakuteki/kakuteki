@@ -21,6 +21,8 @@ I build autonomous robots and applied ML end-to-end — from FPGA and firmware u
 
 ## Featured Projects
 
+- **[fetch-arm](https://github.com/kakuteki/fetch-arm)** (Python) — 6-DoF robot arm for the Mini Pupper 4Q quadruped that picks a ball up from the floor. Design and MuJoCo simulation, with STEP and URDF files.
+- **[emg-hand-viewer](https://github.com/kakuteki/emg-hand-viewer)** (Python) — Estimates hand pose from surface EMG and shows it as a real-time 3D hand model.
 - **[timing-chart](https://github.com/kakuteki/timing-chart)** (TypeScript) — Client-side web tool for drawing timing charts for FPGA and embedded systems, built on WaveDrom.
 - **[Noir](https://github.com/kakuteki/Noir)** (CSS) — Lightweight, modular utility-first CSS framework with a dark aesthetic and no JavaScript. [Live demo](https://kakuteki.github.io/Noir/).
 - **[myo-viewer](https://github.com/kakuteki/myo-viewer)** (Python) — Real-time hand-model viewer for the Myo armband, used in surface-EMG research.

@@ -21,6 +21,8 @@ FPGA・ファームウェアから制御・学習まで、自律ロボットと�
 
 ## 主なプロジェクト
 
+- **[fetch-arm](https://github.com/kakuteki/fetch-arm)** (Python) — 四足ロボットMini Pupper 4Qに載せる6自由度のアーム。床のボールを拾う動作の設計とMuJoCoシミュレーション（STEP・URDFつき）。
+- **[emg-hand-viewer](https://github.com/kakuteki/emg-hand-viewer)** (Python) — 表面筋電から手の形を推定し、3Dの手モデルでリアルタイムに表示。
 - **[timing-chart](https://github.com/kakuteki/timing-chart)** (TypeScript) — FPGA・組み込み向けのタイミングチャート作図Webツール（WaveDromベース、完全クライアントサイド）。
 - **[Noir](https://github.com/kakuteki/Noir)** (CSS) — 軽量・モジュール式のユーティリティファーストCSSフレームワーク。ダーク基調でJavaScript不要。[デモ](https://kakuteki.github.io/Noir/)。
 - **[myo-viewer](https://github.com/kakuteki/myo-viewer)** (Python) — Myoアームバンド用のリアルタイム・ハンドモデルビューア。表面筋電（sEMG）研究で使用。
