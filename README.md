@@ -13,7 +13,7 @@ I build autonomous robots and applied ML end-to-end — from FPGA and firmware u
 
 ## About Me
 
-- Working at RT Corporation and Samurai AI Inc.
+- Working at RT Corporation
 - Based in Tsudanuma, Chiba, Japan
 - Focused on bridging hardware and machine learning: robot control, embedded / FPGA, and sEMG-based ML
 
